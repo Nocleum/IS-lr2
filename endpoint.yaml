@@ -3,6 +3,6 @@ base_url: http://127.0.0.1:8000/v1
 api_key: none
 server: vLLM
 model: Qwen/Qwen3-4B-Instruct-2507
-model_revision: "record exact Hugging Face revision from the LR1 server passport"
+model_revision: cdbee75f17c01a7cc42f958dc650907174af0554
 weights_format: FP16
 hardware: NVIDIA GeForce RTX 5070 Ti
