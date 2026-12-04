@@ -1,0 +1,31 @@
+{
+  "encoder_model": "BAAI/bge-small-en-v1.5",
+  "requested_revision": "main",
+  "resolved_revision": null,
+  "sentence_transformers_version": "5.7.0",
+  "device": "cpu",
+  "dimension": 384,
+  "max_sequence_length": 512,
+  "normalization": true,
+  "query_prefix": "Represent this sentence for searching relevant passages: ",
+  "document_prefix": "none",
+  "document_text_format": "title + newline + abstract sentences joined by one space",
+  "documents": 5183,
+  "truncated_documents": 455,
+  "truncated_fraction": 0.08778699594829249,
+  "raw_token_length_min": 70,
+  "raw_token_length_median": 316.0,
+  "raw_token_length_max": 1939,
+  "embedding_shape": [
+    5183,
+    384
+  ],
+  "embedding_dtype": "float32",
+  "vectors_file": "index/vectors.npy",
+  "vectors_sha256": "89b4594b7e5e417df54b8a78479c7f19996de2baacc0ce755b17448c359dfdf9",
+  "doc_map_sha256": "2aaf4cbe0e1628a26ba539d72b173350217f67c37ef5b80917bda23966e13c70",
+  "rankings_claim_count": 90,
+  "corpus_embedding_seconds": 199.04264397299266,
+  "query_embedding_total_seconds": 0.22105416700651404,
+  "ranking_total_seconds": 0.0645117440726608
+}

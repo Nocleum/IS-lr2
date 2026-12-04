@@ -1,0 +1,36 @@
+experiment: lr2_scifact_rag
+seed: 0
+
+# Retrieval encoder: sentence-transformers on CPU as required by the assignment.
+retrieval:
+  model: BAAI/bge-small-en-v1.5
+  revision: main
+  device: cpu
+  batch_size: 64
+  normalize_embeddings: true
+  max_seq_length: 512
+  query_instruction: "Represent this sentence for searching relevant passages: "
+  top_k_saved: 5
+
+# Must be the same tokenizer/chat template as the LLM served by endpoint.yaml.
+llm:
+  model: Qwen/Qwen3-4B-Instruct-2507
+  tokenizer: Qwen/Qwen3-4B-Instruct-2507
+  temperature: 0.0
+  max_output_tokens: 128
+  input_token_budget: 2048
+  reserve_fraction_if_usage_only: 0.10
+  timeout_seconds: 300
+
+data:
+  archive_url: https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz
+  archive_sha256: 11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be
+  expected_corpus_records: 5183
+  expected_claims_dev_records: 300
+  dev_per_class: 30
+  dev_labels: [SUPPORT, CONTRADICT, NOINFO]
+
+runs:
+  mlflow_tracking_uri: sqlite:///mlflow.db
+  mlflow_experiment: lr2_scifact_rag
+  root: runs

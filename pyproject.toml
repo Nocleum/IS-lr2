@@ -1,0 +1,9 @@
+[project]
+name = "lr2-scifact-rag"
+version = "0.1.0"
+description = "Reproducible SciFact RAG harness for Laboratory Work 2"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

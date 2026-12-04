@@ -1,0 +1,8 @@
+# Reuse the OpenAI-compatible API from LR1.
+base_url: http://127.0.0.1:8000/v1
+api_key: none
+server: vLLM
+model: Qwen/Qwen3-4B-Instruct-2507
+model_revision: "record exact Hugging Face revision from the LR1 server passport"
+weights_format: FP16
+hardware: NVIDIA GeForce RTX 5070 Ti

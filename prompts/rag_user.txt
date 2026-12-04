@@ -1,0 +1,7 @@
+Verify the scientific claim using ONLY the evidence documents below. Do not use outside knowledge. If the documents do not contain a rationale for or against the claim, answer NOINFO. Cite a supplied document and the original sentence numbers that justify SUPPORT or CONTRADICT.
+
+CLAIM:
+{claim}
+
+EVIDENCE DOCUMENTS:
+{context}

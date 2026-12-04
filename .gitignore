@@ -1,0 +1,26 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+.lvenv/
+
+# Downloaded/reconstructible source data
+data/raw/
+data/corpus.jsonl
+data/claims_*.jsonl
+
+# Large/derived index artifacts are packaged for submission, not committed to Git
+index/vectors.npy
+index/documents.jsonl
+index/doc_map.jsonl
+index/rankings.jsonl
+
+# Run artifacts
+runs/
+mlartifacts/
+mlflow.db
+
+# Generated analysis/package outputs
+reports/generated/
+lr2_artifacts.zip
+mlruns/

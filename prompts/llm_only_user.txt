@@ -1,0 +1,4 @@
+Verify this scientific claim using your own knowledge. You may answer NOINFO when the claim cannot be decided reliably. Do not invent a source citation; use null for doc_id and an empty array for sentences.
+
+CLAIM:
+{claim}

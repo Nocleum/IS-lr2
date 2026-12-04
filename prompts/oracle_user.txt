@@ -1,0 +1,7 @@
+Verify the scientific claim using ONLY the supplied gold evidence excerpt. The excerpt is the known annotated rationale for this claim. Decide whether it supports or contradicts the claim and cite its document and original sentence number(s).
+
+CLAIM:
+{claim}
+
+GOLD EVIDENCE:
+{context}
