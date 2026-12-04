@@ -1,0 +1,14 @@
+{
+  "llm_only_kNone": {
+    "n": 60,
+    "accuracy": 0.3333333333333333
+  },
+  "rag_k3": {
+    "n": 60,
+    "accuracy": 0.6833333333333333
+  },
+  "oracle_kNone": {
+    "n": 60,
+    "accuracy": 0.8
+  }
+}

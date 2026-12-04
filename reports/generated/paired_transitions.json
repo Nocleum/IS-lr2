@@ -1,0 +1,23 @@
+{
+  "llm_only_to_rag_k3": {
+    "paired_n": 90,
+    "fixed": 32,
+    "broken": 4,
+    "both_correct": 29,
+    "both_wrong": 25
+  },
+  "rag_k3_to_k1": {
+    "paired_n": 90,
+    "fixed": 9,
+    "broken": 4,
+    "both_correct": 57,
+    "both_wrong": 20
+  },
+  "rag_k3_to_k5": {
+    "paired_n": 90,
+    "fixed": 3,
+    "broken": 26,
+    "both_correct": 35,
+    "both_wrong": 26
+  }
+}
