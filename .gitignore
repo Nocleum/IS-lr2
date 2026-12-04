@@ -18,9 +18,3 @@ index/rankings.jsonl
 # Run artifacts
 runs/
 mlartifacts/
-mlflow.db
-
-# Generated analysis/package outputs
-reports/generated/
-lr2_artifacts.zip
-mlruns/
