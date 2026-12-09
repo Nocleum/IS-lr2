@@ -1,0 +1,12 @@
+{
+  "source": "claims_train.jsonl",
+  "claim_id": "0",
+  "scored": false,
+  "raw_response": "{\n  \"label\": \"NOINFO\",\n  \"doc_id\": null,\n  \"sentences\": []\n}",
+  "generation_time_seconds": 0.6017532280002342,
+  "api_usage_prompt_tokens": 185,
+  "api_usage_completion_tokens": 24,
+  "finish_reason": "stop",
+  "parse_status": "valid",
+  "status": "completed"
+}
