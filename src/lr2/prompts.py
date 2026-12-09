@@ -29,16 +29,43 @@ class ChatTokenCounter:
         self.mode = ("model_chat_template" if self.exact_chat_template else
                      "local_tokenizer_no_chat_template" if self.tokenizer is not None else "character_estimate")
 
+
     def count(self, messages):
-        text = "\n".join(f"{m['role'].upper()}: {m['content']}" for m in messages) + "\nASSISTANT:"
         if self.exact_chat_template:
-            ids = self.tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True)
-            if hasattr(ids, "tolist"): ids = ids.tolist()
-            if ids and isinstance(ids[0], list): ids = ids[0]
+            ids = self.tokenizer.apply_chat_template(
+                messages,
+                tokenize=True,
+                add_generation_prompt=True,
+            )
+
+            # BatchEncoding: извлекаем именно token IDs,
+            # а не количество сообщений.
+            if hasattr(ids, "input_ids"):
+                ids = ids["input_ids"]
+
+            if hasattr(ids, "tolist"):
+                ids = ids.tolist()
+
+            if ids and isinstance(ids[0], list):
+                ids = ids[0]
+
             return len(ids)
+
+        text = "\n".join(
+            f"{m['role'].upper()}: {m['content']}" for m in messages
+        ) + "\nASSISTANT:"
+
         if self.tokenizer is not None:
-            return len(self.tokenizer(text, add_special_tokens=True, truncation=False)["input_ids"])
-        return max(1, (len(text) + 2) // 3)  # intentionally conservative text-only approximation
+            return len(
+                self.tokenizer(
+                    text,
+                    add_special_tokens=True,
+                    truncation=False,
+                )["input_ids"]
+            )
+
+        return max(1, (len(text) + 2) // 3)
+
 
 
 def render_context(transmitted):
