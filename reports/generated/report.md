@@ -8,34 +8,34 @@
 | mode | n | accuracy | recall_SUPPORT | recall_CONTRADICT | recall_NOINFO | correct_citation_fraction_positive | api_errors | parse_errors |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | llm_only_kNone | 90 | 0.3667 | 0.1667 | 0.5000 | 0.4333 |  | 0 | 14 |
-| rag_k3 | 90 | 0.6778 | 0.6000 | 0.7667 | 0.6667 | 0.5000 | 0 | 0 |
+| rag_k3 | 90 | 0.7222 | 0.7333 | 0.7667 | 0.6667 | 0.5667 | 0 | 0 |
 | oracle_kNone | 60 | 0.8000 | 0.7000 | 0.9000 |  | 0.7500 | 0 | 0 |
 | rag_k1 | 90 | 0.7333 | 0.6000 | 0.8000 | 0.8000 | 0.4833 | 0 | 0 |
-| rag_k5 | 90 | 0.4222 | 0.5000 | 0.3667 | 0.4000 | 0.3167 | 0 | 0 |
+| rag_k5 | 90 | 0.7222 | 0.7667 | 0.7667 | 0.6333 | 0.5667 | 0 | 0 |
 
 Попарные переходы:
 ```json
 {
   "llm_only_to_rag_k3": {
     "paired_n": 90,
-    "fixed": 32,
+    "fixed": 36,
     "broken": 4,
     "both_correct": 29,
-    "both_wrong": 25
+    "both_wrong": 21
   },
   "rag_k3_to_k1": {
     "paired_n": 90,
-    "fixed": 9,
-    "broken": 4,
-    "both_correct": 57,
-    "both_wrong": 20
+    "fixed": 6,
+    "broken": 5,
+    "both_correct": 60,
+    "both_wrong": 19
   },
   "rag_k3_to_k5": {
     "paired_n": 90,
-    "fixed": 3,
-    "broken": 26,
-    "both_correct": 35,
-    "both_wrong": 26
+    "fixed": 4,
+    "broken": 4,
+    "both_correct": 61,
+    "both_wrong": 21
   }
 }
 ```
@@ -49,7 +49,7 @@ Oracle сравнивается только на тех же положител
   },
   "rag_k3": {
     "n": 60,
-    "accuracy": 0.6833333333333333
+    "accuracy": 0.75
   },
   "oracle_kNone": {
     "n": 60,

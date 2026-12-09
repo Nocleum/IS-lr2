@@ -5,7 +5,7 @@
   },
   "rag_k3": {
     "n": 60,
-    "accuracy": 0.6833333333333333
+    "accuracy": 0.75
   },
   "oracle_kNone": {
     "n": 60,

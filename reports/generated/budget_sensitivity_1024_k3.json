@@ -1,0 +1,10 @@
+{
+  "budget_tokens": 1024,
+  "effective_budget_tokens": 1024,
+  "k": 3,
+  "n_q_plus": 60,
+  "rationale_coverage": 0.7833333333333333,
+  "avg_transmitted_documents": 2.55,
+  "avg_prompt_tokens": 987.6333333333333,
+  "llm_calls": 0
+}

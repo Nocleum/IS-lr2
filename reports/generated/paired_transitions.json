@@ -1,23 +1,23 @@
 {
   "llm_only_to_rag_k3": {
     "paired_n": 90,
-    "fixed": 32,
+    "fixed": 36,
     "broken": 4,
     "both_correct": 29,
-    "both_wrong": 25
+    "both_wrong": 21
   },
   "rag_k3_to_k1": {
     "paired_n": 90,
-    "fixed": 9,
-    "broken": 4,
-    "both_correct": 57,
-    "both_wrong": 20
+    "fixed": 6,
+    "broken": 5,
+    "both_correct": 60,
+    "both_wrong": 19
   },
   "rag_k3_to_k5": {
     "paired_n": 90,
-    "fixed": 3,
-    "broken": 26,
-    "both_correct": 35,
-    "both_wrong": 26
+    "fixed": 4,
+    "broken": 4,
+    "both_correct": 61,
+    "both_wrong": 21
   }
 }
